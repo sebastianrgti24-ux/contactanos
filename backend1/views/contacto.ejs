@@ -1,0 +1,19 @@
+<%- include("templates/header.ejs", { title: "Contáctanos" }) %>
+
+<h1 class="text-primary mb-4 text-center">Contáctanos</h1>
+
+<form class="mx-auto" style="max-width: 400px;">
+  <div class="mb-3">
+    <label for="nombre" class="form-label">Nombre</label>
+    <input type="text" class="form-control" id="nombre" name="nombre" placeholder="Tu nombre" required>
+  </div>
+
+  <div class="mb-3">
+    <label for="edad" class="form-label">Edad</label>
+    <input type="number" class="form-control" id="edad" name="edad" placeholder="Tu edad" required>
+  </div>
+
+  <button type="submit" class="btn btn-primary w-100">Enviar</button>
+</form>
+
+<%- include("templates/footer.ejs") %>

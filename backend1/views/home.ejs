@@ -1,0 +1,45 @@
+	<%- include("templates/header.ejs")%>
+	<h1 class="text-primary">Inicio</h1>
+	<p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod
+	tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam,
+	quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo
+	consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse
+	cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non
+	proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+	<%
+	    var a=5
+	    var b=10
+	    var c=a+b
+	    var texto="hola es el valor de una variable"
+	%>
+	<%="la suma de a+b es: "+c %>
+	<a href="/info/<%=c%><%= texto%>">enviar datos</a>
+
+	<ul>
+		<% artistas.forEach((artista)=>{%>
+			<li><%=artista%></li>
+		<%})%>
+		
+	</ul>
+	<!-- Tabla Bootstrap con color -->
+	<div class="container mt-4">
+		<h3 class="text-center mb-3">Artistas</h3>
+		<div class="table-responsive col-md-6 mx-auto">
+			<table class="table table-bordered table-striped text-center">
+				<thead class="table-primary">
+					<tr>
+						<th>ARTISTAS</th>
+					</tr>
+				</thead>
+				<tbody>
+					<% artistas.forEach((artista)=>{ %>
+						<tr>
+							<td><%= artista %></td>
+						</tr>
+					<% }) %>
+				</tbody>
+			</table>
+		</div>
+	</div>
+
+<%- include("templates/footer.ejs")%>
